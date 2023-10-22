@@ -42,9 +42,41 @@ Make sure the **Xamarin iOS & Mac** _Environment_ is installed. Locate this in R
 
 ![image](https://github.com/ProgramX-NPledger/Clock/assets/145849772/197ebbcc-859c-4d41-8902-bffdfb5b1738)
 
+### Android SDK
+
+Although this project does not target Android for development, the build process requires it. Therefore, the latest SDK must be installed.
+
+Install the Android SDK from Rider settings under **Build, Execution, Deployment** > **Android** and selecting **Install new**:
+
+![image](https://github.com/ProgramX-NPledger/Clock/assets/145849772/43db9dd3-64a7-4eaa-aad5-83979d32c03b)
+
+Download the latest version:
+
+![image](https://github.com/ProgramX-NPledger/Clock/assets/145849772/e0180f0f-a20a-4243-84f2-d2984cc7127b)
+
+This version must also be selected in the **Build, Execution, Deployment** > **Android** > **SDK Components** section:
+
+![image](https://github.com/ProgramX-NPledger/Clock/assets/145849772/ce0e7efd-7e2d-4d9f-a289-9769ee30dbf0)
+
+Click **Save** to initiate the download.
+
+
+Download the 
+
+Developer mode
+
+If your Windows machine is not in Developer mode, attempting to build the application will fail.
+
+In order to enable Developer Mode, open **Settings** and navigate to **Privacy & Security** > **For developers** and enable Developer mode:
+
+![image](https://github.com/ProgramX-NPledger/Clock/assets/145849772/17b5dfdf-ebaa-4a84-a0d6-1f08729619d2)
+
 # Get the source
 
-Get the source from GitHub:
+Get the source from GitHub. In the folder you wish to clone the code to:
+
+`git https://github.com/ProgramX-NPledger/Clock.git`
+
 
 
 
