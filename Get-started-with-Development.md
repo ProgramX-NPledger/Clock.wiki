@@ -60,9 +60,6 @@ This version must also be selected in the **Build, Execution, Deployment** > **A
 
 Click **Save** to initiate the download.
 
-
-Download the 
-
 Developer mode
 
 If your Windows machine is not in Developer mode, attempting to build the application will fail.
@@ -77,7 +74,13 @@ Get the source from GitHub. In the folder you wish to clone the code to:
 
 `git https://github.com/ProgramX-NPledger/Clock.git`
 
+# Run the 
 
+# Support
+
+The following link will filter raised Issues - and hopefully solutions - for any problems you may encounter. If you encounter a problem not listed, please create an Issue and include the `developer-getting-started` label:
+
+https://github.com/ProgramX-NPledger/Clock/issues?q=label%3Adeveloper-getting-started+
 
 
 
